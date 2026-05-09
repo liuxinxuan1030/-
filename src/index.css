@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-art-pink: #FF8B94;
+  --color-art-blue: #A8D8EA;
+  --color-art-peach: #FFD3B6;
+  --color-art-mint: #A8E6CF;
+  --color-art-purple: #AA96DA;
+  --color-art-yellow: #FFF5BA;
+  --color-art-cream: #FEFBF6;
+  
+  /* Retain old colors for compatibility if needed, but primary focus is new ones */
+  --color-candy-pink: #FFB7B2;
+  --color-candy-mint: #B2E2E2;
+  --color-candy-lavender: #D1BBFF;
+}
+
+body {
+  @apply bg-art-cream text-[#4A4A4A] antialiased;
+}
+
